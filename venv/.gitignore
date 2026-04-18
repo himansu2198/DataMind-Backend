@@ -1,0 +1,12 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.env
+backend/datamind_cache.parquet
+backend/**/*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env

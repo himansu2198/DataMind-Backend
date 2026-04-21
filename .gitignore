@@ -1,0 +1,15 @@
+# 🔹 Python (Backend)
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/**/*.pyc
+backend/datamind_cache.parquet
+
+# 🔹 Node (Frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# 🔹 General (recommended add karo)
+*.log
+.DS_Store
